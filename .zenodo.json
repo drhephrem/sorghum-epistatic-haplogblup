@@ -1,0 +1,46 @@
+{
+  "title": "sorghum-epistatic-haplogblup: Multi-allelic haplotype GWAS and three-kernel epistatic genomic prediction in South Asian dryland sorghum",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "publication_date": "2026-12-24",
+  "description": "Open-source Python 3.11 quantitative-genetics and statistical-genomics pipeline accompanying the Communications Biology manuscript 'Epistatic haplotype prediction informs selection for grain-fodder trade-offs in South Asian dryland sorghum'. Implements two-stage spatial and Mohring-Piepho precision-weighted multi-environment trial (MET) synthesis, three-panel DArTseq multi-well concordance QC, Hill-Weir nonlinear linkage disequilibrium decay, diploid EM Gabriel confidence-interval haplotype partitioning, exact minimum-set-cover Tag-SNP optimization, Kang et al. spectral Q+K multi-allelic haplotype GWAS, Cholesky-factorized three-kernel (haplotype + singleton + Hadamard epistatic) REML with Self-Liang boundary-aware likelihood-ratio testing, out-of-sample training-isolated 25-fold and forward across-cohort validation, dual-purpose and seed-parent selection indices, and 800-DPI publication figure reproduction.",
+  "creators": [
+    {
+      "name": "Habyarimana, Ephrem",
+      "affiliation": "International Crops Research Institute for the Semi-Arid Tropics (ICRISAT), Patancheru, Telangana, India",
+      "orcid": "0000-0003-2731-2744"
+    },
+    {
+      "name": "Polisetty, Sai Krishna",
+      "affiliation": "International Crops Research Institute for the Semi-Arid Tropics (ICRISAT), Patancheru, Telangana, India"
+    },
+    {
+      "name": "Goud, Shrusti",
+      "affiliation": "International Crops Research Institute for the Semi-Arid Tropics (ICRISAT), Patancheru, Telangana, India"
+    },
+    {
+      "name": "Gorthy, Sunita",
+      "affiliation": "International Crops Research Institute for the Semi-Arid Tropics (ICRISAT), Patancheru, Telangana, India"
+    },
+    {
+      "name": "Chavan, Sonal",
+      "affiliation": "International Crops Research Institute for the Semi-Arid Tropics (ICRISAT), Patancheru, Telangana, India"
+    },
+    {
+      "name": "Li, Jieqin",
+      "affiliation": "College of Agriculture, Anhui Science and Technology University, Fengyang, China"
+    }
+  ],
+  "keywords": [
+    "Sorghum bicolor",
+    "haplotype-block GWAS",
+    "genomic prediction",
+    "epistasis",
+    "multi-kernel GBLUP",
+    "DArTseq",
+    "multi-environment trials",
+    "quantitative genetics"
+  ]
+}
